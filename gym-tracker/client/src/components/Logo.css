@@ -1,0 +1,26 @@
+.logo {
+  position: absolute; /* place over page content */
+  top: 5px;
+  left: 10px;
+  display: block; /* no extra flex box needed if letters are positioned */
+  font-family: 'Arial', sans-serif;
+  font-weight: bold;
+  text-decoration: none; /* remove underline */
+  background: none; /* ensure no white background */
+  color: #ffb6c1; /* default color if needed */
+  z-index: 1000; /* make sure it's on top */
+}
+
+.logo-g {
+  font-size: 60px; /* big G */
+  color: #ffb6c1;
+  position: relative;
+}
+
+.logo-t {
+  font-size: 60px; /* smaller T */
+  color: #ffb6c1;
+  position: absolute;
+  top: 12px;
+  left: 36px;
+}
